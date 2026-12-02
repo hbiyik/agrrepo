@@ -49,10 +49,6 @@
 	path = mpp/mpp-git
 	url = https://github.com/7Ji-PKGBUILDs/mpp-git.git
 	branch = master
-[submodule "kodi/kodi-mpp-git"]
-	path = kodi/kodi-mpp-git
-	url = https://github.com/7Ji-PKGBUILDs/kodi-mpp-git.git
-	branch = gitweb
 [submodule "kernel/rockchip/linux-aarch64-rockchip-bsp5.10-radxa-git"]
 	path = kernel/rockchip/linux-aarch64-rockchip-bsp5.10-radxa-git
 	url = https://github.com/7Ji-PKGBUILDs/linux-aarch64-rockchip-bsp5.10-radxa-git.git
