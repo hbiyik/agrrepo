@@ -1,0 +1,32 @@
+pkgbase = linux-aarch64-rockchip-bsp6.1-joshua-git
+	pkgver = 6.1.43.r1266030.gd3e66fee
+	pkgrel = 2
+	url = https://github.com/Joshua-Riek
+	arch = aarch64
+	license = GPL2
+	makedepends = cpio
+	makedepends = xmlto
+	makedepends = docbook-xsl
+	makedepends = kmod
+	makedepends = inetutils
+	makedepends = bc
+	makedepends = git
+	makedepends = dtc
+	options = !strip
+	source = git+https://github.com/Joshua-Riek/linux-rockchip.git#branch=noble
+	source = localversion.config
+	source = panthor.patch::https://github.com/hbiyik/linux/compare/aa54fa4e0712616d44f2c2f312ecc35c0827833d...linux-6.1-stan-rkr3-panthor.patch
+	sha512sums = SKIP
+	sha512sums = 9ec050e491788b8428395fc28b6d8486d64d314d8b85e97d8df30a35bd7b85d2ed84682e7b2eaed7b471b73aa51119e360761a099719eed9952713e0caba17ce
+	sha512sums = 89161d6da2a5487b3ce520125fd4cd3c03b674c390bab3884fd824caf8cc36186074b696c1295ca3c0f6d14e57bf829a450f1c9faac207788832bfb32872424b
+
+pkgname = linux-aarch64-rockchip-bsp6.1-joshua-git
+	pkgdesc = The linux-rockchip kernel, with patches picked by Joshua Riek focusing on RK3588
+	depends = coreutils
+	depends = kmod
+	depends = initramfs
+	optdepends = wireless-regdb: to set the correct wireless channels of your country
+
+pkgname = linux-aarch64-rockchip-bsp6.1-joshua-git-headers
+	pkgdesc = Headers and scripts for building modules for the linux-rockchip kernel, with patches picked by Joshua Riek focusing on RK3588
+	depends = python
