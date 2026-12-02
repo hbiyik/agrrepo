@@ -18,7 +18,7 @@ jobs:
           "gitweb-dlagent",
           "linux-aarch64-rk3588-collabora-git linux-aarch64-rk3588-collabora-git-headers",
           "linux-aarch64-rockchip-bsp5.10-radxa-git linux-aarch64-rockchip-bsp5.10-radxa-git-headers",
-          "linux-aarch64-rockchip-bsp6.1-armbian-git linux-aarch64-rockchip-bsp6.1-armbian-git-headers",
+          "linux-aarch64-rockchip-armbian-git linux-aarch64-rockchip-armbian-git-headers",
           "linux-aarch64-rockchip-bsp6.1-joshua-git linux-aarch64-rockchip-bsp6.1-joshua-git-headers",
           "linux-aarch64-rockchip-bsp6.1-boogie-git linux-aarch64-rockchip-bsp6.1-boogie-headers-git linux-aarch64-rockchip-bsp6.1-boogie-dtb-git linux-aarch64-rockchip-bsp6.1-boogie-openvfd-git",
           "librga-multi",
