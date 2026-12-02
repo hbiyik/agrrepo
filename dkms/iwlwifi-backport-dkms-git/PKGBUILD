@@ -15,7 +15,7 @@ sha256sums=('SKIP'
             'SKIP'
             'SKIP')
 depends=('dkms' 'python' 'bc')
-makedepends=('linux-aarch64-rockchip-bsp6.1-armbian-git-headers')
+makedepends=('linux-aarch64-rockchip-armbian-git-headers')
 
 _switchcore(){
   cd ${srcdir}/$_srcname
